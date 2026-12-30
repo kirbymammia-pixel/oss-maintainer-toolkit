@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oss-maintainer-toolkit"
+version = "0.1.0"
+description = "A dependency-free CLI for checking public GitHub repository basics"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "OSS Maintainer Toolkit contributors" }]
+classifiers = [
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+]
+
+[project.scripts]
+oss-health = "oss_maintainer_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["oss_maintainer_toolkit*"]
